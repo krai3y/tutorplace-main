@@ -1,0 +1,10 @@
+.popup.hidden
+    .popup__layout
+        img(src="assets/images/exit.svg", alt="").popup__exit
+        p.popup__title Овладей нейросетями!
+        p.popup__text Получи в подарок доступ ко всем курсам
+        img(src="assets/images/gifts.svg", alt="").popup__gifts
+        form(action="").popup__form
+            input(type="email" placeholder="Введите e-mail" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" required).popup__input
+            .popup__error ошибка
+            button(type="submit").popup__btn Получить доступ

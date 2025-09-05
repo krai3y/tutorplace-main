@@ -1,0 +1,30 @@
+{
+  "name": "tutorplace-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "browser-sync": "^3.0.3",
+    "gulp": "^5.0.1",
+    "gulp-clean": "^0.4.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-imagemin": "^7.1.0",
+    "gulp-newer": "^1.4.0",
+    "gulp-sass": "^5.1.0",
+    "gulp-uglify-es": "^3.0.0",
+    "sass": "^1.91.0"
+  },
+  "dependencies": {
+    "gulp-pug": "^5.0.0",
+    "normalize.css": "^8.0.1",
+    "pug": "^3.0.3",
+    "pug-cli": "^1.0.0-alpha6",
+    "reset-css": "^5.0.2"
+  }
+}

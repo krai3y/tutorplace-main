@@ -1,0 +1,123 @@
+%font-hero {
+    font-size: 120px;
+    font-family: "Involve-medium", sans-serif;
+    font-weight: 500;
+    letter-spacing: 2.40px;
+    line-height: 108.0px;
+
+    @media (max-width: 1400px) {
+        font-size: 100px;
+    }
+
+    @media (max-width: 1000px) {
+        font-size: 80px;
+    }
+
+    @media (max-width: 650px) {
+        font-size: 52px;
+        line-height: normal;
+    }
+}
+
+%font-heading {
+    font-size: 80px;
+    font-family: "Involve-medium", sans-serif;
+    font-weight: 500;
+    letter-spacing: 1.60px;
+    line-height: 72.0px;
+
+    @media (max-width: 1400px) {
+        font-size: 60px;
+    }
+
+    @media (max-width: 1000px) {
+        font-size: 50px;
+    }
+
+    @media (max-width: 650px) {
+        font-size: 36px;
+        line-height: normal;
+    }
+}
+
+%font-subheading {
+    font-size: 44px;
+    font-family: "Involve-regular", sans-serif;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 48.4px;
+
+    @media (max-width: 1400px) {
+        font-size: 40px;
+    }
+
+    @media (max-width: 1000px) {
+        font-size: 36px;
+    }
+
+    @media (max-width: 650px) {
+        font-size: 30px;
+        line-height: normal;
+    }
+
+}
+
+%font-large {
+    font-size: 24px;
+    font-family: "Evolventa-regular", Helvetica;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 26.4px;
+
+    @media (max-width: 1400px) {
+        font-size: 20px;
+    }
+
+    @media (max-width: 650px) {
+        font-size: 16px;
+        line-height: normal;
+    }
+}
+
+%font-small {
+    font-size: 16px;
+    font-family: "Evolventa-regular", sans-serif;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 17.6px;
+
+    @media (max-width: 1400px) {
+        font-size: 14px;
+    }
+
+    @media (max-width: 650px) {
+        font-size: 12px;
+        line-height: normal;
+    }
+
+}
+
+%font-absolute {
+    font-size: 213px;
+    font-family: "Involve-bold", Helvetica;
+    font-weight: 700;
+    letter-spacing: 4.26px;
+    line-height: 191.7px;
+    -webkit-text-stroke: 1px white;
+
+    @media (max-width: 1400px) {
+        font-size: 130px;
+    }
+
+    @media (max-width: 1000px) {
+        font-size: 100px;
+    }
+
+    @media (max-width: 650px) {
+        font-size: 50px;
+    }
+
+    @media (max-width: 400px) {
+        font-size: 40px;
+    }
+}
